@@ -1,6 +1,6 @@
 # Aria2c as systemd service:
 
-1. Create the config file `/etc/aria2.daemon`:
+1. Create the config file `/etc/aria2c.daemon`:
 ```ini
 continue=true
 enable-rpc=true
