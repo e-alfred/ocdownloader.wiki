@@ -47,8 +47,11 @@ Description=Aria2c download manager
 After=network.target
 
 [Service]
+RuntimeDirectory=aria2c
+RuntimeDirectoryMode=0755
 Type=simple
 User=www-data
+ExecStartPre=-/bin/touch /var/run/aria2c/aria2c.sess
 ExecStart=/usr/bin/aria2c --console-log-level=warn --conf-path=/etc/aria2c.daemon
 
 [Install]
